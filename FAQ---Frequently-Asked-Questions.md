@@ -1,5 +1,3 @@
-Welcome to the Google Drive™ for VSCode wiki!
-
 This page presents some frequently asked questions which might be helpful for you. Before opening issues, please check whether your question has already been answered here.
 
 ### The name org.freedesktop.secrets was not provided by any .service files
