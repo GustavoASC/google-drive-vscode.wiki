@@ -1,1 +1,1 @@
-Welcome to the google-drive-vscode wiki!
+Welcome to the Google Drive™ for VSCode!
